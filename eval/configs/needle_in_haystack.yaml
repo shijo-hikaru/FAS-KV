@@ -1,0 +1,13 @@
+# kvpress EvaluationConfig for Needle-in-a-Haystack (set --max_context_length and --needle_depth).
+dataset: needle_in_haystack
+data_dir: "4096"
+model: Qwen/Qwen3-1.7B
+compression_ratio: 0.7
+max_context_length: 8000
+needle_depth: 50
+query_aware: false
+fraction: 1.0
+output_dir: ./results/needle_in_haystack
+model_kwargs:
+  # attn_implementation: kvpress uses flash_attention_2 when flash-attn is installed, else sdpa
+  dtype: auto

@@ -1,0 +1,11 @@
+# kvpress EvaluationConfig for RULER (--data_dir 4096 or 16384).
+dataset: ruler
+data_dir: "4096"
+model: Qwen/Qwen3-1.7B
+compression_ratio: 0.7
+query_aware: false
+fraction: 1.0
+output_dir: ./results/ruler
+model_kwargs:
+  # attn_implementation: kvpress uses flash_attention_2 when flash-attn is installed, else sdpa
+  dtype: auto

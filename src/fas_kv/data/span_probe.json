@@ -1,0 +1,37 @@
+{
+ "context": "NEXUS value ALPHA has code \"cobaltarc731\".\nEMBER value GAMMA has code \"lumenfold928\".\nPRISM value BETA has code \"silvermesh562\".\nEMBER value ZETA has code \"harborwave184\".\nLUMEN value DELTA has code \"copperfield729\".\nEMBER value ALPHA has code \"embervex314\".\nORBIT value GAMMA has code \"meadowgrid846\".\nEMBER value ETA has code \"crystalpath205\".\nNEXUS value BETA has code \"velvetarc490\".\nEMBER value DELTA has code \"velvetgrid613\".\nPRISM value ALPHA has code \"quartzmesh357\".\nLUMEN value BETA has code \"silverlane802\".\nEMBER value BETA has code \"quartzlane407\".\nORBIT value DELTA has code \"cobaltfield691\".\nNEXUS value GAMMA has code \"harborgrid538\".\nEMBER value THETA has code \"copperwave976\".\nPRISM value DELTA has code \"crystalmesh143\".\nLUMEN value ALPHA has code \"meadowlane624\".\nORBIT value BETA has code \"velvetpath815\".\nEMBER value EPSILON has code \"silverfield269\".",
+ "targets": [
+  "lumenfold928",
+  "embervex314",
+  "velvetgrid613",
+  "quartzlane407"
+ ],
+ "questions": [
+  {
+   "question": "What are the codes for EMBER values GAMMA, ALPHA, DELTA, and BETA? Answer with only the four codes in that order, separated by commas.",
+   "answer": "lumenfold928, embervex314, velvetgrid613, quartzlane407"
+  },
+  {
+   "question": "What is the code for EMBER value GAMMA? Answer with only the code.",
+   "answer": "lumenfold928"
+  },
+  {
+   "question": "What is the code for EMBER value ALPHA? Answer with only the code.",
+   "answer": "embervex314"
+  },
+  {
+   "question": "What is the code for EMBER value DELTA? Answer with only the code.",
+   "answer": "velvetgrid613"
+  },
+  {
+   "question": "What is the code for EMBER value BETA? Answer with only the code.",
+   "answer": "quartzlane407"
+  }
+ ],
+ "neutral_records": [
+  "NEXUS value ALPHA has code \"cobaltarc731\".",
+  "PRISM value BETA has code \"silvermesh562\".",
+  "LUMEN value DELTA has code \"copperfield729\".",
+  "ORBIT value GAMMA has code \"meadowgrid846\"."
+ ]
+}

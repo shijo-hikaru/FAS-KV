@@ -1,0 +1,10 @@
+# kvpress EvaluationConfig for LongBench (one task per run: set --data_dir <task>).
+dataset: longbench
+model: Qwen/Qwen3-1.7B
+compression_ratio: 0.7
+query_aware: false           # compress the context before the question is appended
+fraction: 1.0
+output_dir: ./results/longbench
+model_kwargs:
+  # attn_implementation: kvpress uses flash_attention_2 when flash-attn is installed, else sdpa
+  dtype: auto

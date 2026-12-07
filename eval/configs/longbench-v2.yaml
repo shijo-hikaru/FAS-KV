@@ -1,0 +1,13 @@
+# kvpress EvaluationConfig for LongBench-v2 (503 multiple-choice questions; set --data_dir 0shot).
+# Contexts longer than max_context_length tokens are cut to their first max_context_length tokens (kvpress).
+dataset: longbench-v2
+model: Qwen/Qwen3-8B
+compression_ratio: 0.7
+query_aware: false           # compress the context before the question is appended
+max_context_length: 32000
+max_new_tokens: 16
+fraction: 1.0
+output_dir: ./results/longbench-v2
+model_kwargs:
+  # attn_implementation: kvpress uses flash_attention_2 when flash-attn is installed, else sdpa
+  dtype: auto
